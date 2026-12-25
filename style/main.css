@@ -11,8 +11,8 @@ body {
 }
 
 .container {
-    width: 750px;
-    height: 675px;
+    width: 700px;
+    height: 625px;
     perspective: 500px;
 }
 
